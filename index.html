@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المراجعة البشرية وأخطاء الذكاء الاصطناعي | بحث أكاديمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#overview" class="brand" aria-label="العودة إلى بداية البحث">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>بحث الذكاء الاصطناعي والمراجعة البشرية</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="التنقل بين الأقسام">
+        <a href="#overview" class="nav-link active">المقدمة</a>
+        <a href="#theory" class="nav-link">الإطار النظري</a>
+        <a href="#errors" class="nav-link">تصنيف الأخطاء</a>
+        <a href="#review" class="nav-link">المراجعة والتقييم</a>
+        <a href="#conclusions" class="nav-link">التوصيات والخاتمة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" title="تبديل المظهر" aria-label="تبديل المظهر الفاتح والداكن">🌙</button>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: المقدمة والإشكالية -->
+    <section id="overview" class="section section-hero">
+      <div class="hero-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <span class="eyebrow">مشروع بحثي أكاديمي • الصف الثاني بكالوريا ثانوي</span>
+          <h1>المراجعة البشرية وأخطاء الذكاء الاصطناعي وتقييم أثره في المحتوى المولّد</h1>
+          <p class="hero-subtitle">
+            دراسة تحليلية منهجية لآليات الضبط البشري وتصنيف الإخفاقات الخوارزمية ومؤشرات جودة المخرجات الرقمية
+          </p>
+
+          <div class="hero-meta">
+            <span>إعداد الطالبة: <strong>آيات أشرف (Ayat Ashraf)</strong></span>
+            <span class="sep">•</span>
+            <span>الثاني بكالوريا ثانوي</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#errors" class="btn btn-primary">استكشف الأخطاء والمختبر</a>
+            <a href="#review" class="btn btn-outline">جرّب حاسبة الجودة QI<sub>net</sub></a>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal">
+          <div class="stat-card tilt-card">
+            <span class="stat-num" data-count="7">7</span>
+            <span class="stat-label">فئات لأخطاء الذكاء الاصطناعي</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <span class="stat-num" data-count="4">4</span>
+            <span class="stat-label">طبقات للمراجعة البشرية</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <span class="stat-num" data-count="6">6</span>
+            <span class="stat-label">أبعاد لمؤشر جودة المحتوى</span>
+          </div>
+          <div class="stat-card tilt-card">
+            <span class="stat-num" data-count="4">4</span>
+            <span class="stat-label">مراجع علمية عالمية محكّمة</span>
+          </div>
+        </div>
+
+        <div class="tabs-wrapper reveal">
+          <div class="tabs-bar" role="tablist" aria-label="ملخص ومقدمة وإشكالية البحث">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-abstract">الملخص</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-intro">المقدمة</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-problem">الإشكالية والأسئلة</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-goals">الأهمية والأهداف</button>
+          </div>
+
+          <div class="tab-panel active" id="tab-abstract" role="tabpanel">
+            <p>
+              يتناول هذا المشروع البحثي إشكالية جوهرية في بيئة الإنتاج المعرفي والإعلامي المعاصرة، تتمثل في طبيعة الأخطاء التي تصدر عن أنظمة الذكاء الاصطناعي التوليدي، ودور المراجعة البشرية بوصفها آلية ضبط ومعالجة وتقييم لأثر هذه الأنظمة في المحتوى المولّد. فعلى الرغم من القدرة الفائقة للنماذج اللغوية الكبيرة والأنظمة التوليدية متعددة الوسائط على إنتاج نصوص وصور ومقاطع مرئية بسرعة غير مسبوقة وطلاقة أسلوبية عالية، فإنها لا تزال عرضة لإخفاقات بنيوية ومعرفية خطيرة، أبرزها الهلوسات المعلوماتية، والتحيزات الخوارزمية، والافتقار إلى السياق الثقافي والأخلاقي، والتلفيق المرجعي، وإعادة إنتاج القوالب النمطية.
+            </p>
+            <p>
+              يهدف البحث إلى تفكيك منظومة الأخطاء في المحتوى المولّد بالذكاء الاصطناعي، وبناء إطار تصنيفي دقيق لأنماطها، ثم تحليل نماذج المراجعة البشرية المعمول بها في المؤسسات الإعلامية والأكاديمية والتقنية، وفي مقدمتها نموذج الإنسان في الحلقة، ونموذج الإنسان فوق الحلقة، ونموذج التحقق متعدد الطبقات. كما يقترح البحث مصفوفة كمية ونوعية لتقييم أثر الذكاء الاصطناعي بعد إخضاعه للمراجعة البشرية، تشمل أبعاد الدقة المعرفية، والسلامة الأخلاقية، والأصالة الأسلوبية، والملاءمة السياقية، وكفاءة الوقت والتكلفة.
+            </p>
+            <p>
+              يعتمد المشروع على المنهج الوصفي التحليلي والمنهج التطبيقي المقارن، من خلال تصميم خطة بحثية متكاملة تجمع بين تحليل الأدبيات العلمية والدراسة الميدانية على عينة من النصوص المولّدة ومراجعيها. وتخلص الدراسة إلى أن المراجعة البشرية لا تُعد مجرد خطوة تجميلية أو تصحيح لغوي سطحي، بل هي شرط معرفي وأخلاقي وحوكمي لا غنى عنه لتحويل مخرجات الذكاء الاصطناعي من مسودات احتمالية غير موثوقة إلى محتوى آمن وموثوق وقابل للاستخدام المهني والأكاديمي.
+            </p>
+            <div class="keywords">
+              <span class="kw-title">الكلمات المفتاحية:</span>
+              <span class="pill">المراجعة البشرية</span>
+              <span class="pill">أخطاء الذكاء الاصطناعي</span>
+              <span class="pill">المحتوى المولّد</span>
+              <span class="pill">الإنسان في الحلقة</span>
+              <span class="pill">الهلوسة المعلوماتية</span>
+              <span class="pill">التحيز الخوارزمي</span>
+              <span class="pill">تقييم الجودة</span>
+              <span class="pill">حوكمة الذكاء الاصطناعي</span>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-intro" role="tabpanel">
+            <p>
+              شهد العقد الثالث من القرن الحادي والعشرين تحولاً جذرياً في طبيعة إنتاج المحتوى الرقمي، مدفوعاً بالانتشار المتسارع لنماذج الذكاء الاصطناعي التوليدي. وقد انتقلت هذه الأنظمة من نطاق المختبرات البحثية المتخصصة إلى صلب الممارسة اليومية في الصحافة، والبحث العلمي، والتعليم، والتسويق، والتشريع، والاتصال المؤسسي. ومع هذا الانتقال، برزت مفارقة لافتة تتمثل في الفجوة الواضحة بين الطلاقة الشكلية للمحتوى المولّد وبين موثوقيته المعرفية وصلاحيته الأخلاقية والسياقية. فالنص الذي ينتجه النموذج اللغوي قد يبدو متماسكاً ومقنعاً في لغته، غير أنه قد ينطوي على معلومات مختلقة، أو استنتاجات منطقية معطوبة، أو تحيزات ثقافية كامنة يصعب اكتشافها من القراءة السطحية.
+            </p>
+            <p>
+              في هذا السياق، عاد العنصر البشري ليتصدر واجهة النقاش العلمي حول مستقبل الصناعات المعرفية، ولكن من زاوية وظيفية جديدة؛ إذ لم يعد دور الإنسان مقتصراً على التأليف الحصري من الصفر، بل امتد ليشمل الإشراف، والتدقيق، والتقويم، وإدارة المخاطر المعرفية والأخلاقية. وتكتسب المراجعة البشرية أهمية مضاعفة لأن النماذج التوليدية تعمل استناداً إلى آليات احتمالية وتنبؤية لا تمتلك فهماً حقيقياً للعالم المادي أو التزاماً أخلاقياً بالحقيقة. ومن ثم، فإن أي اعتماد غير مراقب على هذه المخرجات ينذر بتآكل الثقة في الفضاء الرقمي، وتفاقم ظاهرة التضليل المعرفي غير المقصود والمقصود على حد سواء.
+            </p>
+            <p>
+              انطلاقاً من هذه المعطيات، يأتي هذا المشروع البحثي ليقدم معالجة علمية منهجية للعلاقة التفاعلية بين أخطاء الذكاء الاصطناعي وممارسات المراجعة البشرية، مع التركيز على تطوير أدوات دقيقة لتقييم الأثر الفعلي للتدخل البشري والتقني في جودة المحتوى المولّد، بما يخدم صانعي القرار، والباحثين، ومديري المؤسسات الإعلامية والأكاديمية الساعين إلى توظيف الذكاء الاصطناعي بمسؤولية وكفاءة.
+            </p>
+          </div>
+
+          <div class="tab-panel" id="tab-problem" role="tabpanel">
+            <p>
+              تتبلور إشكالية هذا المشروع البحثي في التساؤل حول كيفية الموازنة بين المكاسب الإنتاجية الهائلة التي يوفرها الذكاء الاصطناعي التوليدي وبين المخاطر المعرفية والأخلاقية واللغوية الناجمة عن أخطائه الكامنة. ففي ظل غياب معايير موحدة ومقننة للمراجعة البشرية، تلجأ كثير من المؤسسات والأفراد إلى ممارسات اجتهادية تتراوح بين الاعتماد الكلي غير المدقق على المخرجات الآلية، وبين الرفض القاطع لتقنيات التوليد، وكلا الموقفين يفتقر إلى الأساس العلمي السليم.
+            </p>
+            <div class="callout">
+              <strong>السؤال الرئيسي للبحث:</strong>
+              ما طبيعة الأخطاء التي تصدر عن أنظمة الذكاء الاصطناعي التوليدي، وكيف تسهم المراجعة البشرية المنهجية في اكتشافها ومعالجتها وتقييم أثرها في جودة المحتوى المولّد؟
+            </div>
+            <h3 class="mini-heading">الأسئلة الفرعية:</h3>
+            <ol class="clean-list">
+              <li>ما أبرز فئات الأخطاء المعرفية واللغوية والمنهجية والأخلاقية التي تظهر في المحتوى المولّد بالذكاء الاصطناعي؟</li>
+              <li>ما الأسباب التقنية والتدريبية والسياقية الكامنة وراء نشوء هذه الأخطاء واستمرارها رغم التطور المتسارع للنماذج التوليدية؟</li>
+              <li>ما نماذج وآليات المراجعة البشرية الأكثر فاعلية في ضبط جودة المحتوى المولّد وتقليص معدلات الخطأ والتحيز؟</li>
+              <li>ما المعايير والمؤشرات الكمية والنوعية الملائمة لتقييم أثر الذكاء الاصطناعي والمراجعة البشرية في المخرجات النهائية؟</li>
+              <li>ما التحديات الإدراكية والمهنية التي تواجه المراجعين البشريين أثناء تدقيق المحتوى المولّد، مثل التحيز للأتمتة والإرهاق المعرفي؟</li>
+            </ol>
+          </div>
+
+          <div class="tab-panel" id="tab-goals" role="tabpanel">
+            <div class="two-col">
+              <div>
+                <h3 class="mini-heading">أولاً: الأهمية العلمية والعملية</h3>
+                <p>
+                  تستمد هذه الدراسة أهميتها العلمية من كونها تعالج تقاطعاً بحثياً حديثاً يجمع بين علوم الحاسوب، والاتصال، والمنهجية العلمية، وأخلاقيات التقنية. فهي تسد فجوة معرفية واضحة في الأدبيات العربية المتخصصة التي تركز غالباً إما على الجوانب التقنية البحتة للخوارزميات، أو على التحذيرات العامة من مخاطر الذكاء الاصطناعي، دون التعمق في بناء نماذج تشغيلية للمراجعة البشرية وتقييم الأثر.
+                </p>
+                <p>
+                  أما على المستوى العملي، فإن نتائج هذا المشروع توفر دليلاً استرشادياً للجامعات، ودور النشر، وغرف الأخبار، والشركات الاستشارية، لوضع سياسات حوكمة داخلية واضحة تنظم استخدام أدوات التوليد الآلي، وتحدد مسؤوليات المراجعين البشريين، وتقلص المخاطر القانونية والمهنية المرتبطة بنشر محتوى غير دقيق أو متحيز.
+                </p>
+              </div>
+              <div>
+                <h3 class="mini-heading">ثانياً: أهداف البحث</h3>
+                <ul class="check-list">
+                  <li>بناء تصنيف علمي شامل لأنواع أخطاء الذكاء الاصطناعي التوليدي في النصوص والمحتوى الرقمي المتنوع.</li>
+                  <li>تحديد الجذور التقنية والإحصائية لظواهر الهلوسة المعلوماتية والتحيز الخوارزمي وفقدان السياق.</li>
+                  <li>تقييم كفاءة أطر المراجعة البشرية المختلفة (الإنسان في الحلقة، الإنسان فوق الحلقة، والمراجعة التشاركية).</li>
+                  <li>تطوير نموذج معياري لقياس أثر الذكاء الاصطناعي في المحتوى المولّد قبل المراجعة البشرية وبعدها.</li>
+                  <li>رصد ظاهرة "التحيز للأتمتة" لدى المراجعين البشريين واقتراح إجراءات لتعزيز التفكير النقدي أثناء التدقيق.</li>
+                  <li>تقديم حزمة من التوصيات التطبيقية لحوكمة استخدام الذكاء الاصطناعي التوليدي في المؤسسات المعرفية والإعلامية.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: الإطار النظري والمنهجية -->
+    <section id="theory" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">القسم الثاني</span>
+          <h2>الإطار النظري ومنهجية البحث</h2>
+          <p>مفهوم المحتوى المولّد، مستويات التحكم البشري، خلاصة الأدبيات العلمية، وخطة الدراسة التطبيقية.</p>
+        </div>
+
+        <div class="card-block reveal">
+          <h3 class="mini-heading">مفهوم المحتوى المولّد بالذكاء الاصطناعي</h3>
+          <p>
+            يُقصد بالمحتوى المولّد بالذكاء الاصطناعي كل مادة رقمية — نصية أو بصرية أو صوتية أو برمجية — يتم إنتاجها كلياً أو جزئياً بواسطة نماذج تعلم آلي عميق مدرَّبة على كميات ضخمة من البيانات، وتعمل على توليد مخرجات جديدة تحاكي الأنماط البشرية استجابةً لموجهات أو أوامر نصية. وعلى خلاف الأنظمة القائمة على القواعد الثابتة أو محركات البحث التقليدية التي تسترجع وثائق موجودة مسبقاً، تقوم النماذج التوليدية بتركيب المحتوى لحظياً عبر حساب احتمالات تسلسل الكلمات أو الرموز أو البكسلات.
+          </p>
+        </div>
+
+        <h3 class="sub-section-title reveal">مستويات التدخل البشري وأنظمة التحكم (Shneiderman, 2022)</h3>
+        <p class="sub-desc reveal">تستند المراجعة البشرية إلى مبدأ التكامل المعرفي، الذي يقرن القدرات الإحصائية للآلة بالوعي السياقي والمسؤولية الأخلاقية والحس النقدي لدى الإنسان.</p>
+
+        <div class="grid-3 reveal">
+          <article class="control-card safe">
+            <div class="badge badge-low">أمان مرتفع</div>
+            <h4>الإنسان في الحلقة</h4>
+            <span class="en-term">Human-in-the-Loop (HITL)</span>
+            <p>يشارك المراجع البشري بصورة مباشرة في كل دورة إنتاج، فيصوغ الأوامر، ويختبر المخرجات، ويصحح الأخطاء، ويعتمد النسخة النهائية قبل نشرها.</p>
+            <div class="meter-label"><span>مستوى الرقابة البشرية</span><span>100%</span></div>
+            <div class="meter"><span data-width="100%" style="width: 100%"></span></div>
+          </article>
+
+          <article class="control-card medium">
+            <div class="badge badge-med">إشراف دوري</div>
+            <h4>الإنسان فوق الحلقة</h4>
+            <span class="en-term">Human-on-the-Loop (HOTL)</span>
+            <p>يتولى الإنسان الإشراف الاستراتيجي وتحديد المعايير ومراقبة العينات الدورية من المخرجات الآلية، مع التدخل عند رصد انحرافات أو تجاوزات للعتبات المقبولة.</p>
+            <div class="meter-label"><span>مستوى الرقابة البشرية</span><span>60%</span></div>
+            <div class="meter"><span data-width="60%" style="width: 60%"></span></div>
+          </article>
+
+          <article class="control-card danger">
+            <div class="badge badge-crit">خطورة مرتفعة</div>
+            <h4>الإنسان خارج الحلقة</h4>
+            <span class="en-term">Human-out-of-the-Loop (HOOTL)</span>
+            <p>النموذج الأكثر خطورة في المحتوى المعرفي، حيث تعمل الخوارزمية باستقلالية تامة دون إشراف بشري مباشر، مما يرفع احتمالية انتشار الأخطاء الكارثية.</p>
+            <div class="meter-label"><span>مستوى الرقابة البشرية</span><span>0%</span></div>
+            <div class="meter"><span data-width="6%" style="width: 6%"></span></div>
+          </article>
+        </div>
+
+        <h3 class="sub-section-title reveal">قراءة تحليلية في الأدبيات العلمية</h3>
+        <div class="grid-3 reveal">
+          <article class="mini-card">
+            <span class="cite-year">Bender et al., 2021</span>
+            <h4>"الببغاوات العشوائية"</h4>
+            <p>دقة النماذج اللغوية لا تتناسب طردياً مع طلاقتها؛ فهي قد تنتج نصوصاً متماسكة نحوياً ودلالياً دون أي فهم مرجعي أو التزام بالحقيقة.</p>
+          </article>
+          <article class="mini-card">
+            <span class="cite-year">Ji et al., 2023</span>
+            <h4>أنماط الهلوسة</h4>
+            <p>يميّز الباحثون بين <strong>الهلوسة الجوهرية</strong> التي تناقض المصدر المرجعي مباشرة، و<strong>الهلوسة العرضية</strong> التي تضيف معلومات غير مدعومة يصعب التحقق منها.</p>
+          </article>
+          <article class="mini-card">
+            <span class="cite-year">NIST, 2023</span>
+            <h4>حوكمة المخاطر (AI RMF)</h4>
+            <p>الاختبار الآلي وحده لا يكفي لضمان الموثوقية، بل يجب دمجه مع تقييم بشري منظم يراعي السياقات الاجتماعية والقانونية والثقافية — مع حاجة ماسة لأدوات عربية.</p>
+          </article>
+        </div>
+
+        <div class="methodology-box reveal">
+          <h3 class="mini-heading">منهجية البحث وإجراءاته التطبيقية</h3>
+          <div class="grid-3 compact-gap">
+            <div class="method-item">
+              <h4>المنهج البحثي</h4>
+              <p><strong>المنهج المختلط:</strong> يجمع بين الوصفي التحليلي (تأصيل المفاهيم وتصنيف الأخطاء) والتجريبي المقارن (قياس الفروق الإحصائية والنوعية قبل المراجعة وبعدها).</p>
+            </div>
+            <div class="method-item">
+              <h4>مجتمع البحث وعينته</h4>
+              <p>نصوص مولّدة بـ <strong>3 نماذج لغوية كبرى</strong> عبر 4 مجالات (أخبار صحفية، ملخصات أكاديمية، نصوص صحية، مقالات اقتصادية)، ومراجعون بخبرة لا تقل عن <strong>5 سنوات</strong>.</p>
+            </div>
+            <div class="method-item">
+              <h4>أدوات جمع البيانات</h4>
+              <ul>
+                <li>بطاقة رصد وتصنيف الأخطاء (طفيف / متوسط / حرج).</li>
+                <li>مقياس تقييم الجودة (من 1 إلى 5 عبر 6 محاور).</li>
+                <li>سجل الزمن والجهد التحريري مقارنة بالتأليف من الصفر.</li>
+                <li>مقابلات شبه منظمة لرصد التحديات الإدراكية.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: تصنيف الأخطاء والمختبر التفاعلي -->
+    <section id="errors" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">القسم الثالث</span>
+          <h2>تصنيف أخطاء الذكاء الاصطناعي ومختبر الاكتشاف</h2>
+          <p>تفكيك سبع فئات رئيسية للأخطاء التي تظهر في المحتوى المولّد، يليها مختبر تدريبي قصير لتجربة دور المراجع البشري.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="تصفية الأخطاء حسب درجة الخطورة">
+          <button type="button" class="filter-btn active" data-filter="all">الكل (7)</button>
+          <button type="button" class="filter-btn" data-filter="critical">خطورة عالية جداً (2)</button>
+          <button type="button" class="filter-btn" data-filter="high">خطورة عالية (2)</button>
+          <button type="button" class="filter-btn" data-filter="medium">متوسطة ومنخفضة (3)</button>
+        </div>
+
+        <div class="errors-grid reveal" id="errorsGrid">
+          <article class="error-card" data-severity="critical">
+            <div class="error-head">
+              <span class="error-num">01</span>
+              <span class="badge badge-crit">عالية جداً</span>
+            </div>
+            <h3>الهلوسة المعلوماتية</h3>
+            <p><strong>المظاهر:</strong> اختلاق حقائق، أو أرقام، أو تواريخ، أو وقائع تاريخية وعلمية لا أساس لها من الصحة وتقديمها بثقة عالية.</p>
+            <p><strong>السبب التقني:</strong> الاعتماد على التنبؤ الإحصائي بالكلمة التالية دون قاعدة معرفة تحققية صارمة.</p>
+            <p class="error-impact">تقوض المصداقية المعرفية وتنتج تضليلاً مباشراً.</p>
+          </article>
+
+          <article class="error-card" data-severity="high">
+            <div class="error-head">
+              <span class="error-num">02</span>
+              <span class="badge badge-high">عالية</span>
+            </div>
+            <h3>التلفيق المرجعي</h3>
+            <p><strong>المظاهر:</strong> توليد أسماء مؤلفين وعناوين دراسات وروابط ومجلات علمية وهمية أو خلط مؤلف بعنوان بحث آخر.</p>
+            <p><strong>السبب التقني:</strong> تعلّم بنية الاستشهاد المرجعي شكلياً دون ربط حقيقي بقواعد البيانات الببليوغرافية.</p>
+            <p class="error-impact">تضر بالنزاهة الأكاديمية والقانونية في البحوث والتقارير.</p>
+          </article>
+
+          <article class="error-card" data-severity="high">
+            <div class="error-head">
+              <span class="error-num">03</span>
+              <span class="badge badge-high">عالية</span>
+            </div>
+            <h3>التحيز الخوارزمي</h3>
+            <p><strong>المظاهر:</strong> إعادة إنتاج صور نمطية ثقافية أو جندرية أو عرقية أو أيديولوجية، أو تهميش وجهات نظر محددة.</p>
+            <p><strong>السبب التقني:</strong> تحيزات كامنة في بيانات التدريب الضخمة المجمعة من الإنترنت غير المنقى.</p>
+            <p class="error-impact">تؤثر في العدالة الاجتماعية وتعمق الفجوات الثقافية.</p>
+          </article>
+
+          <article class="error-card" data-severity="medium">
+            <div class="error-head">
+              <span class="error-num">04</span>
+              <span class="badge badge-med">متوسطة إلى عالية</span>
+            </div>
+            <h3>الأخطاء المنطقية والاستدلالية</h3>
+            <p><strong>المظاهر:</strong> تناقض داخلي بين فقرات النص، أو قفزات استنتاجية غير مبررة، أو خلط بين الارتباط والسببية.</p>
+            <p><strong>السبب التقني:</strong> ضعف التخطيط الدلالي بعيد المدى ومحدودية نافذة السياق والاستدلال الرمزي.</p>
+            <p class="error-impact">تُضعف القيمة التحليلية للمحتوى العلمي.</p>
+          </article>
+
+          <article class="error-card" data-severity="medium">
+            <div class="error-head">
+              <span class="error-num">05</span>
+              <span class="badge badge-med">متوسطة</span>
+            </div>
+            <h3>فقدان السياق الثقافي واللغوي</h3>
+            <p><strong>المظاهر:</strong> استخدام تعبيرات مترجمة حرفياً، أو تجاهل الخصوصيات الدينية والقانونية والمحلية للمجتمع المستهدف.</p>
+            <p><strong>السبب التقني:</strong> هيمنة البيانات الإنجليزية والغربية على أوزان التدريب مقارنة باللغة العربية.</p>
+            <p class="error-impact">تقلل من قابلية الفهم والقبول لدى الجمهور المحلي.</p>
+          </article>
+
+          <article class="error-card" data-severity="medium">
+            <div class="error-head">
+              <span class="error-num">06</span>
+              <span class="badge badge-low">منخفضة إلى متوسطة</span>
+            </div>
+            <h3>التسطيح والتكرار الأسلوبي</h3>
+            <p><strong>المظاهر:</strong> إنتاج لغة إنشائية عامة خالية من العمق، وتكرار نفس التراكيب والجمل الافتتاحية والختامية.</p>
+            <p><strong>السبب التقني:</strong> التحيز نحو المتوسط الإحصائي للأسلوب البشري وتفضيل العبارات الآمنة.</p>
+            <p class="error-impact">تضعف الأصالة والإبداع الفكري.</p>
+          </article>
+
+          <article class="error-card" data-severity="critical">
+            <div class="error-head">
+              <span class="error-num">07</span>
+              <span class="badge badge-crit">عالية جداً</span>
+            </div>
+            <h3>الإخفاقات الأخلاقية والقانونية</h3>
+            <p><strong>المظاهر:</strong> انتهاك حقوق الملكية الفكرية، أو تسريب بيانات حساسة، أو تقديم نصائح طبية وقانونية غير مرخصة.</p>
+            <p><strong>السبب التقني:</strong> عدم كفاية آليات التمشيط الأخلاقي ومحدودية حواجز الأمان التقنية.</p>
+            <p class="error-impact">تعرض المؤسسات للمساءلة القانونية والأخلاقية.</p>
+          </article>
+        </div>
+
+        <!-- Creative interactive Mini-Lab -->
+        <div class="lab-card reveal">
+          <div class="lab-header">
+            <div>
+              <span class="eyebrow small">تجربة تفاعلية إبداعية</span>
+              <h3>مختبر التدقيق: اكتشف الخطأ بنفسك</h3>
+              <p>اقرأ المقتطف التالي كما لو أنك مراجع بشري، وحدد نوع الخطأ الكامن فيه لمحاربة "التحيز للأتمتة".</p>
+            </div>
+            <div class="lab-score" id="labScore">النتيجة: 0 / 3</div>
+          </div>
+
+          <div class="lab-case">
+            <span class="lab-step" id="labStep">حالة 1 من 3</span>
+            <blockquote id="labQuote"></blockquote>
+            <div class="lab-options" id="labOptions"></div>
+            <div class="lab-feedback" id="labFeedback" hidden></div>
+            <div class="lab-nav">
+              <button type="button" class="btn btn-outline btn-sm" id="labNextBtn" hidden>الحالة التالية ←</button>
+              <button type="button" class="btn btn-primary btn-sm" id="labRestartBtn" hidden>إعادة التجربة</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: المراجعة البشرية ومؤشر الجودة -->
+    <section id="review" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">القسم الرابع</span>
+          <h2>آليات المراجعة البشرية وحاسبة مؤشر الجودة (QI<sub>net</sub>)</h2>
+          <p>دورة التدقيق متعددة الطبقات، مخاطر التحيز للأتمتة، والنموذج الكمي المقترح لقياس أثر المراجعة البشرية.</p>
+        </div>
+
+        <h3 class="sub-section-title reveal">دورة المراجعة البشرية متعددة الطبقات</h3>
+        <div class="layers-grid reveal">
+          <div class="layer-card">
+            <span class="layer-step">الطبقة 1</span>
+            <h4>التحقق المصدري والواقعي</h4>
+            <p>تفكيك كل ادعاء عددي، أو تاريخي، أو اسم علم، أو مرجع، ومطابقته مع مصادر أولية موثوقة ومستقلة عن الذكاء الاصطناعي (Fact-Checking).</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">الطبقة 2</span>
+            <h4>الفحص المنطقي والمنهجي</h4>
+            <p>مراجعة تسلسل الحجج، والاتساق الداخلي بين المقدمات والنتائج، والتأكد من خلو النص من المغالطات المنطقية أو التعميمات المتسرعة.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">الطبقة 3</span>
+            <h4>التدقيق الأخلاقي والثقافي</h4>
+            <p>رصد أي إشارات تمييزية، أو تحيزات غير واعية، أو مصطلحات لا تلائم السياق الثقافي والقانوني للجمهور المستهدف.</p>
+          </div>
+          <div class="layer-card">
+            <span class="layer-step">الطبقة 4</span>
+            <h4>التحرير الأسلوبي والبصمة البشرية</h4>
+            <p>إعادة صياغة العبارات النمطية، وتنويع البنية الإيقاعية للجمل، وإثراء النص بأمثلة واقعية ورؤى نقدية لا يمتلكها النموذج الآلي.</p>
+          </div>
+        </div>
+
+        <div class="bias-banner reveal">
+          <div>
+            <h3>التحدي الإدراكي: التحيز للأتمتة (Automation Bias)</h3>
+            <p>
+              هو ميل المراجع البشري إلى الوثوق المفرط بالمخرجات الصادرة عن النظام الآلي بسبب سلاسة أسلوبها وسرعة إنتاجها، مما يخفض اليقظة النقدية ويسمح بتمرير أخطاء جسيمة، ويتفاقم مع ضغط الوقت وكميات النصوص الضخمة مسبباً <strong>الإرهاق المعرفي</strong>.
+            </p>
+          </div>
+          <div class="mitigation-box">
+            <strong>استراتيجيات التغلب:</strong>
+            <ul>
+              <li>إخفاء مصدر النص أحياناً أثناء التقييم الأعمى.</li>
+              <li>قوائم فحص إلزامية لتوثيق كل حقيقة مرجعية.</li>
+              <li>تدوير المراجعين بين التوليد والتدقيق المستقل.</li>
+              <li>التدريب المستمر على التفكير النقدي وكشف الهلوسات.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-section-title reveal">مؤشر الجودة المرجّح وحاسبة التحسن الصافي (QI<sub>net</sub>)</h3>
+        <div class="formula-card reveal" dir="ltr">
+          <code>QI<sub>net</sub> = [ ∑ (w<sub>i</sub> × S<sub>post,i</sub>) − ∑ (w<sub>i</sub> × S<sub>pre,i</sub>) ] / ∑ (w<sub>i</sub> × S<sub>pre,i</sub>) × 100%</code>
+        </div>
+        <p class="formula-note reveal">
+          حيث تمثل <strong>QI<sub>net</sub></strong> نسبة التحسن الصافي في جودة المحتوى، و<strong>w<sub>i</sub></strong> الوزن النسبي لكل بُعد (المجموع = 100%)، و<strong>S<sub>pre,i</sub></strong> الدرجة قبل المراجعة البشرية، و<strong>S<sub>post,i</sub></strong> الدرجة بعد المراجعة.
+        </p>
+
+        <div class="calc-layout reveal">
+          <div class="table-wrap">
+            <table class="eval-table">
+              <thead>
+                <tr>
+                  <th>بُعد التقييم</th>
+                  <th>الوزن</th>
+                  <th>المؤشر الفرعي وأداة التحقق</th>
+                  <th>قبل (1–5)</th>
+                  <th>بعد (1–5)</th>
+                </tr>
+              </thead>
+              <tbody id="calcTableBody"></tbody>
+            </table>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite">
+            <span class="eyebrow small">النتيجة المباشرة</span>
+            <div class="qi-display" id="qiResult">+51.9%</div>
+            <p class="qi-label">نسبة التحسن الصافي (QI<sub>net</sub>)</p>
+
+            <div class="compare-bars">
+              <div class="bar-row">
+                <div class="bar-head"><span>قبل المراجعة</span><strong id="preScoreText">2.70 / 5</strong></div>
+                <div class="bar-track"><span class="bar-fill bar-pre" id="preBar"></span></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-head"><span>بعد المراجعة</span><strong id="postScoreText">4.10 / 5</strong></div>
+                <div class="bar-track"><span class="bar-fill bar-post" id="postBar"></span></div>
+              </div>
+            </div>
+
+            <div class="qi-verdict" id="qiVerdict"></div>
+            <button type="button" class="btn btn-outline btn-sm full-w" id="resetCalcBtn">إعادة القيم الافتراضية</button>
+          </aside>
+        </div>
+
+        <div class="checklist-card reveal">
+          <div class="checklist-head">
+            <h4>قائمة التحقق السريع قبل النشر</h4>
+            <span id="checklistStatus">0 من 4 مكتمل</span>
+          </div>
+          <div class="checklist-items">
+            <label><input type="checkbox" class="review-check"> تم التحقق من جميع الأرقام والتواريخ والمراجع من مصادر أولية مستقلة.</label>
+            <label><input type="checkbox" class="review-check"> تم فحص الاتساق المنطقي وخلو النص من القفزات الاستنتاجية.</label>
+            <label><input type="checkbox" class="review-check"> تم تدقيق النص أخلاقياً وثقافياً للتأكد من حياده وملاءمته للجمهور العربي.</label>
+            <label><input type="checkbox" class="review-check"> تم حفظ المسودة الآلية والنسخة البشرية النهائية في سجل المراجعة (Audit Trail).</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: المناقشة والتوصيات والخاتمة -->
+    <section id="conclusions" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">القسم الخامس</span>
+          <h2>المناقشة والتوصيات والخاتمة والمراجع</h2>
+          <p>التحولات المعرفية والمهنية الكبرى، خارطة الحوكمة التطبيقية، خلاصة البحث، والمراجع المعتمدة.</p>
+        </div>
+
+        <h3 class="sub-section-title reveal">تحليل الآثار المعرفية والمهنية</h3>
+        <div class="grid-3 reveal">
+          <article class="mini-card accent-top">
+            <span class="shift-num">الأثر الأول</span>
+            <h4>إعادة تعريف مهارة الكتابة</h4>
+            <p>لم تعد الميزة التنافسية في سرعة صياغة الفقرات، بل في صياغة الأسئلة الدقيقة، واكتشاف التناقضات الخفية، وتفكيك التحيزات، والتحقق الصارم من الموثوقية.</p>
+          </article>
+          <article class="mini-card accent-top">
+            <span class="shift-num">الأثر الثاني</span>
+            <h4>المسؤولية القانونية والأخلاقية</h4>
+            <p>لا يمكن مساءلة الخوارزمية عن التشهير أو الانتحال العلمي؛ فالمسؤولية النهائية تقع على الإنسان والمؤسسة، مما يجعل المراجعة خط الدفاع الأول والإفصاح واجباً.</p>
+          </article>
+          <article class="mini-card accent-top">
+            <span class="shift-num">الأثر الثالث</span>
+            <h4>جودة الفضاء الرقمي العربي</h4>
+            <p>استمرار تدفق النصوص الآلية المهلوسة والمترجمة حرفياً يؤدي إلى <strong>تلوث بيانات التدريب المستقبلية</strong>، فتتدرّب النماذج القادمة على أخطاء الأجيال السابقة.</p>
+          </article>
+        </div>
+
+        <h3 class="sub-section-title reveal">التوصيات والحوكمة التطبيقية</h3>
+        <div class="rec-grid reveal">
+          <div class="rec-item">
+            <span class="rec-num">1</span>
+            <div>
+              <h4>اعتماد سياسات حوكمة مكتوبة ومعلنة</h4>
+              <p>تحدد فيها الجامعات والمؤسسات الإعلامية ومراكز الأبحاث المجالات المسموح بها وتُلزم بالإفصاح عن نسبة ودور الأداة الآلية.</p>
+            </div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">2</span>
+            <div>
+              <h4>حظر النشر غير المراجع بشرياً</h4>
+              <p>منع نشر أي محتوى مولّد في المجالات الحساسة (الطبية، القانونية، الأخبار العاجلة، الأبحاث المحكّمة) دون توقيع مراجع مختص.</p>
+            </div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">3</span>
+            <div>
+              <h4>تطوير قوائم فحص معيارية بالعربية</h4>
+              <p>تصميم أدلة تدقيق عملية موجهة للمحررين والباحثين العرب لرصد الهلوسات والمراجع المختلقة والترجمات الحرفية والتحيزات.</p>
+            </div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">4</span>
+            <div>
+              <h4>الاستثمار في التدريب على التحقق النقدي</h4>
+              <p>دمج مهارات "تقييم مخرجات الذكاء الاصطناعي" ومواجهة التحيز للأتمتة ضمن المناهج الجامعية وبرامج التدريب المهني.</p>
+            </div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">5</span>
+            <div>
+              <h4>دعم قواعد بيانات ومراجع عربية مفتوحة</h4>
+              <p>تمكين الأنظمة المستقبلية من الاستناد إلى مصادر عربية عالية الجودة لتقليل الفجوة السياقية واللغوية الحالية.</p>
+            </div>
+          </div>
+          <div class="rec-item">
+            <span class="rec-num">6</span>
+            <div>
+              <h4>توثيق سجل المراجعة (Audit Trail)</h4>
+              <p>الاحتفاظ بنسختين من المحتوى الحساس (المسودة الآلية والنسخة المحررة بشرياً) لأغراض المساءلة وضمان الجودة والتطوير.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="conclusion-box reveal">
+          <h3>الخاتمة</h3>
+          <p>
+            تؤكد معطيات هذا المشروع البحثي أن الذكاء الاصطناعي التوليدي يمثل أداة معرفية فائقة القدرة، لكنها أداة ناقصة بطبيعتها الإحصائية والاحتمالية، ولا يمكن أن ترتقي وحدها إلى مستوى الموثوقية والمسؤولية التي يتطلبها المحتوى الإعلامي والعلمي والأخلاقي. فالأخطاء التي تصدر عن هذه الأنظمة ليست مجرد عيوب عابرة سرعان ما تختفي، بل هي نتائج بنيوية مرتبطة بكيفية تمثيل اللغة والبيانات واحتمالات التنبؤ.
+          </p>
+          <p>
+            ومن ثم، فإن المراجعة البشرية المنهجية تمثل الركيزة الأساسية لتحويل إمكانات الذكاء الاصطناعي إلى قيمة مضافة حقيقية ومستدامة. وعندما تقترن بنموذج تقييم كمي ونوعي دقيق يوازن بين الدقة المعرفية والسلامة الأخلاقية وكفاءة الإنتاج، يصبح بالإمكان توظيف التكنولوجيا الحديثة بوصفها <strong>شريكاً مساعداً يعزز القدرة البشرية ولا يستبدلها</strong>، ويصون نزاهة المعرفة ومصداقيتها في العصر الرقمي.
+          </p>
+        </div>
+
+        <div class="refs-box reveal">
+          <h3 class="mini-heading">المراجع العلمية</h3>
+          <ol class="refs-list" dir="ltr">
+            <li>Bender, E. M., Gebru, T., McMillan-Major, A., &amp; Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? <em>Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency</em>, 610–623.</li>
+            <li>Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y. J., Madotto, A., &amp; Fung, P. (2023). Survey of hallucination in natural language generation. <em>ACM Computing Surveys</em>, 55(12), 1–38.</li>
+            <li>National Institute of Standards and Technology (NIST). (2023). <em>Artificial Intelligence Risk Management Framework (AI RMF 1.0)</em>. U.S. Department of Commerce.</li>
+            <li>Shneiderman, B. (2022). <em>Human-Centered AI</em>. Oxford University Press.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-student">
+        <p class="student-name">إعداد الطالبة: <strong>Ayat Ashraf</strong> — آيات أشرف</p>
+        <p class="student-grade">2nd Baccalaureate Secondary • الصف الثاني بكالوريا ثانوي</p>
+      </div>
+      <div class="footer-meta">
+        <p>مشروع بحثي: المراجعة البشرية وأخطاء الذكاء الاصطناعي وتقييم أثره في المحتوى المولّد</p>
+        <a href="#overview" class="back-top">العودة للأعلى ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="floating-top" id="floatingTop" aria-label="العودة للأعلى" title="العودة للأعلى">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
